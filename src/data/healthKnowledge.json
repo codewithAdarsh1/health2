@@ -1,0 +1,446 @@
+{
+  "version": "1.0-draft",
+  "disclaimer": "Draft educational reference — not medical advice or diagnosis. Clinician review required before real patient use.",
+  "articles": [
+    {
+      "id": "hypertension",
+      "topic": "hypertension",
+      "tags": ["hypertension", "blood pressure", "bp", "amlodipine", "telmisartan", "losartan", "उच्च रक्तचाप", "रक्तचाप", "प्रेसर"],
+      "titleEn": "High Blood Pressure (Hypertension) Medicine Basics",
+      "titleNe": "उच्च रक्तचाप (प्रेसर) को औषधि सम्बन्धी सामान्य जानकारी",
+      "summaryEn": "Blood pressure medicines usually work best when taken at the same time every day, even when you feel fine.",
+      "summaryNe": "सञ्चो महसुस भए पनि उच्च रक्तचापको औषधि डाक्टरले भनेको एउटै समयमा नियमित खानु राम्रो मानिन्छ।",
+      "bulletsEn": [
+        "Do not stop or change BP medicine on your own just because readings look normal.",
+        "Keep a small notebook or app record of home BP checks to show your doctor.",
+        "Watch for dizziness when standing up fast and ask your doctor before adding painkillers like NSAIDs."
+      ],
+      "bulletsNe": [
+        "रक्तचाप सामान्य देखियो भन्दैमा आफैंले औषधि नरोक्नुहोस् वा मात्रा नबदल्नुहोस्।",
+        "घरमा नापेको रक्तचापको विवरण टिपेर डाक्टरलाई देखाउनुहोस्।",
+        "छिट्टै उठ्दा चक्कर लागेमा वा दुखाइको औषधि थप्नुपरेमा डाक्टरसँग सोध्नुहोस्।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Hypertension"
+    },
+    {
+      "id": "type2-diabetes",
+      "topic": "diabetes",
+      "tags": ["diabetes", "blood sugar", "metformin", "insulin", "glimepiride", "gliclazide", "मधुमेह", "चिनी रोग", "सुगर"],
+      "titleEn": "Type 2 Diabetes Medicines & Daily Routine",
+      "titleNe": "मधुमेह (चिनी रोग) को औषधि र दैनिक बानी",
+      "summaryEn": "Blood sugar medicines need consistent meal timing, pack verification, and regular doctor follow-up.",
+      "summaryNe": "मधुमेहको औषधिमा खाना खाने समय, सही प्याक र नियमित डाक्टर जाँच निकै महत्त्वपूर्ण हुन्छ।",
+      "bulletsEn": [
+        "Check whether your tablet is immediate-release or extended-release (ER/SR) before taking it.",
+        "Always check insulin brand, type, and strength carefully — insulin is a high-risk medicine.",
+        "Share low-sugar episodes (sweating, shaking) or frequent missed doses with your doctor."
+      ],
+      "bulletsNe": [
+        "चक्की सामान्य हो कि लामो असर गर्ने (ER/SR) हो भनेर प्याकमा जाँच्नुहोस्।",
+        "इन्सुलिनको ब्रान्ड, प्रकार र मात्रा सधैं ध्यान दिएर जाँच्नुहोस् — यो उच्च जोखिम औषधि हो।",
+        "पसिना आउने, काम्ने वा बारम्बार खुराक छुट्ने भएमा डाक्टरलाई जानकारी दिनुहोस्।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Diabetes"
+    },
+    {
+      "id": "hypothyroidism",
+      "topic": "thyroid",
+      "tags": ["hypothyroidism", "thyroid", "levothyroxine", "thyronorm", "eltroxin", "थाइरोइड", "लेभोथाइरोक्सिन"],
+      "titleEn": "Thyroid (Levothyroxine) Care & Brand Consistency",
+      "titleNe": "थाइरोइड (लेभोथाइरोक्सिन) र ब्रान्ड एकरूपता",
+      "summaryEn": "Levothyroxine is measured in tiny micrograms (mcg), so even small strength or brand shifts can change your lab results.",
+      "summaryNe": "लेभोथाइरोक्सिन अति सानो मात्रा (mcg) मा हुन्छ, त्यसैले शक्ति वा कम्पनी फेरिँदा असर बदलिन सक्छ।",
+      "bulletsEn": [
+        "Many doctors advise taking it with water on an empty stomach, separated from calcium or iron.",
+        "Verify mcg strength carefully (for example 12.5 mcg vs 25 mcg vs 50 mcg).",
+        "If the pharmacy changes your brand or company, ask your doctor or pharmacist before switching."
+      ],
+      "bulletsNe": [
+        "धेरै डाक्टरहरूले खाली पेटमा पानीसँग, क्याल्सियम वा आइरनभन्दा फरक समयमा खान सल्लाह दिन्छन्।",
+        "मात्रा (mcg) राम्ररी जाँच्नुहोस् (जस्तै 12.5 mcg, 25 mcg वा 50 mcg)।",
+        "फार्मेसीले कम्पनी फेरेमा सुरु गर्नुअघि डाक्टर वा फार्मासिस्टसँग सोध्नुहोस्।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Thyroid"
+    },
+    {
+      "id": "epilepsy-carbamazepine",
+      "topic": "epilepsy",
+      "tags": ["epilepsy", "seizure", "carbamazepine", "phenytoin", "tegrital", "tegretol", "छारेरोग", "कार्बामाजेपाइन"],
+      "titleEn": "Epilepsy & Seizure Medicines (Why Exact Brand Matters)",
+      "titleNe": "छारेरोगको औषधि (किन उही ब्रान्ड चाहिन्छ)",
+      "summaryEn": "Seizure medicines like carbamazepine and phenytoin are narrow-index medicines where changing company or release type can trigger problems.",
+      "summaryNe": "कार्बामाजेपाइन र फेनिटोइन जस्ता छारेरोगका औषधिमा कम्पनी वा घुलिने गति (SR/CR) फेरिँदा समस्या आउन सक्छ।",
+      "bulletsEn": [
+        "Always check generic name, strength, release type (SR/CR/IR), AND company on every refill.",
+        "Do not stop seizure medicine abruptly without talking to your doctor.",
+        "Store refills ahead of time so you never run out between clinic visits."
+      ],
+      "bulletsNe": [
+        "हरेक पटक किन्दा जेनेरिक नाम, शक्ति, प्रकार (SR/CR/IR) र कम्पनी चारै कुरा जाँच्नुहोस्।",
+        "डाक्टरसँग नसोधी छारेरोगको औषधि अचानक नरोक्नुहोस्।",
+        "औषधि सकिनुअघि नै समयमा व्यवस्था गरेर राख्नुहोस्।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Epilepsy"
+    },
+    {
+      "id": "asthma-inhalers",
+      "topic": "asthma",
+      "tags": ["asthma", "inhaler", "salbutamol", "asthalin", "theophylline", "copd", "wheezing", "दम", "पम्प", "सास"],
+      "titleEn": "Asthma & Inhaler Basics",
+      "titleNe": "दम र इनहेलर (पम्प) प्रयोगको आधारभूत जानकारी",
+      "summaryEn": "Inhalers deliver medicine straight to the airways, and technique matters as much as the medicine itself.",
+      "summaryNe": "पम्पले औषधिलाई सिधै श्वासनलीमा पुर्‍याउँछ, त्यसैले सहि तरिकाले प्रयोग गर्नु महत्त्वपूर्ण हुन्छ।",
+      "bulletsEn": [
+        "Ask your doctor or pharmacist to watch your inhaler technique once every few visits.",
+        "Keep track of how many puffs remain and check the expiry date on the canister.",
+        "If taking oral theophylline or aminophylline, keep the same brand and report nausea or fast heartbeat."
+      ],
+      "bulletsNe": [
+        "भेटको बेला डाक्टर वा फार्मासिस्टलाई पम्प तान्ने तरिका जाँच्न अनुरोध गर्नुहोस्।",
+        "कति पफ बाँकी छ र म्याद कहिले सकिन्छ भनेर हेरिरहनुहोस्।",
+        "थियोफाइलिन वा अमिनोफाइलिन खानेले उही कम्पनी कायम राख्नुहोस् र वाकवाकी वा धड्कन बढेमा डाक्टरलाई भन्नुहोस्।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Respiratory"
+    },
+    {
+      "id": "gerd-acidity",
+      "topic": "gastritis",
+      "tags": ["gerd", "acidity", "gastritis", "ulcer", "pantoprazole", "omeprazole", "rabeprazole", "ग्यास्ट्रिक", "अम्लपित्त", "एसिडिटी"],
+      "titleEn": "GERD, Gastritis & Acid-Reducer Medicines",
+      "titleNe": "ग्यास्ट्रिक र अम्लपित्तको औषधि",
+      "summaryEn": "Acid-reducing tablets like pantoprazole and omeprazole are often delayed-release (DR/EC) and work best when swallowed whole.",
+      "summaryNe": "प्यान्टोप्राजोल र ओमेप्राजोल जस्ता ग्यास्ट्रिकका चक्की प्रायः पेटमा पछि घुलिने (DR/EC) हुन्छन् र नचपाई निल्नुपर्छ।",
+      "bulletsEn": [
+        "Doctors often suggest taking them before a meal — follow the timing on your card.",
+        "Do not crush or chew delayed-release capsules or enteric-coated tablets.",
+        "Tell your doctor if acidity lasts weeks or you regularly take painkillers (NSAIDs)."
+      ],
+      "bulletsNe": [
+        "प्रायः खाना खानुअघि खान सल्लाह दिइन्छ — आफ्नो कार्डमा भएको समय पालना गर्नुहोस्।",
+        "DR/EC लेखिएको चक्की वा क्याप्सुल नफोर्नुहोस् र नचपाउनुहोस्।",
+        "धेरै हप्तासम्म ग्यास्ट्रिक रहिरहे वा दुखाइको औषधि खाइरहनु परेमा डाक्टरसँग सोध्नुहोस्।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · GI Health"
+    },
+    {
+      "id": "viral-fever-paracetamol",
+      "topic": "fever",
+      "tags": ["viral fever", "fever", "paracetamol", "acetaminophen", "cetamol", "nico", "flexon", "duplicate", "ज्वरो", "पारासिटामोल", "सिटामोल"],
+      "titleEn": "Viral Fever & Avoiding Duplicate Paracetamol",
+      "titleNe": "भाइरल ज्वरो र पारासिटामोल दोहोरिन नदिने",
+      "summaryEn": "Many cold, flu, and pain tablets in Nepal hide paracetamol inside combination brands — taking two together can double your intake by mistake.",
+      "summaryNe": "नेपालका धेरै रुघाखोकी र दुखाइका ट्याब्लेटमा पारासिटामोल मिसिएको हुन्छ — सँगै खाँदा अञ्जानमा दोहोरिन सक्छ।",
+      "bulletsEn": [
+        "Always check the ingredient line: brands like Cetamol, Nico, Dolo, and Flexon all contain paracetamol.",
+        "Never combine two fever or pain packs without checking their generic ingredients with a pharmacist or doctor.",
+        "Rest and drink clean fluids; follow up with your doctor if fever persists or new warning signs appear."
+      ],
+      "bulletsNe": [
+        "पत्तामा मुख्य तत्त्व हेर्नुहोस्: Cetamol, Nico, Dolo र Flexon सबैमा पारासिटामोल हुन्छ।",
+        "फार्मासिस्ट वा डाक्टरसँग नसोधी दुई वटा ज्वरो/दुखाइका औषधि सँगै नखानुहोस्।",
+        "आराम गर्नुहोस् र सफा झोलिलो कुरा खानुहोस्; ज्वरो नघटेमा डाक्टरलाई देखाउनुहोस्।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Fever & Duplicate Safety"
+    },
+    {
+      "id": "antibiotic-course",
+      "topic": "antibiotics",
+      "tags": ["antibiotic", "amoxicillin", "azithromycin", "cefixime", "ciprofloxacin", "course", "infection", "एन्टिबायोटिक", "संक्रमण"],
+      "titleEn": "Finishing Your Prescribed Antibiotic Course",
+      "titleNe": "एन्टिबायोटिकको पूरा कोर्स किन खाने?",
+      "summaryEn": "Antibiotics treat bacterial infections, not viral colds, and stopping early can allow bacteria to survive and become resistant.",
+      "summaryNe": "एन्टिबायोटिक ब्याक्टेरियाको लागि हो (भाइरल रुघाको लागि होइन), र बीचैमा रोक्दा कीटाणु फेरि बलियो हुन सक्छ।",
+      "bulletsEn": [
+        "Take the full number of days prescribed by your doctor, even if you feel better on day 2 or 3.",
+        "Never use leftover antibiotics from an earlier illness or another family member.",
+        "Check your allergy record first (especially penicillin allergy before taking amoxicillin or Augmentin)."
+      ],
+      "bulletsNe": [
+        "२–३ दिनमै सञ्चो लागे पनि डाक्टरले तोकेको पूरा दिन औषधि खानुहोस्।",
+        "पुरानो वा अर्को व्यक्तिको बाँकी रहेको एन्टिबायोटिक नखानुहोस्।",
+        "खानुअघि आफ्नो एलर्जी कार्ड हेर्नुहोस् (विशेष गरी पेनिसिलिन एलर्जी भए amoxicillin / Augmentin)।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Antibiotics"
+    },
+    {
+      "id": "warfarin-blood-thinners",
+      "topic": "anticoagulants",
+      "tags": ["warfarin", "blood thinner", "anticoagulant", "inr", "coumadin", "acenocoumarol", "aspirin", "वार्फारिन", "रगत पातलो"],
+      "titleEn": "Warfarin & Blood Thinner Safety",
+      "titleNe": "वार्फारिन र रगत पातलो बनाउने औषधिको सावधानी",
+      "summaryEn": "Warfarin is a high-risk blood thinner that requires consistent brand, careful strength checks, and regular INR blood testing.",
+      "summaryNe": "वार्फारिन उच्च जोखिमको रगत पातलो बनाउने औषधि हो, जसमा उही कम्पनी, सही शक्ति र नियमित INR जाँच आवश्यक पर्छ।",
+      "bulletsEn": [
+        "Double-check strength every refill (1 mg vs 2 mg vs 5 mg tablets can look similar).",
+        "Tell every doctor, dentist, and pharmacist that you take a blood thinner before starting new medicines or painkillers.",
+        "Report unusual bruising, bleeding gums, or dark stools to your doctor promptly."
+      ],
+      "bulletsNe": [
+        "हरेक पटक किन्दा शक्ति जाँच्नुहोस् (1 mg, 2 mg र 5 mg उस्तै देखिन सक्छन्)।",
+        "नयाँ औषधि वा दुखाइको चक्की सुरु गर्नुअघि डाक्टर, दाँतको डाक्टर र फार्मासिस्टलाई रगत पातलो औषधि खाने कुरा भन्नुहोस्।",
+        "अस्वाभाविक नीलडाम, गिजाबाट रगत वा कालो दिसा देखिएमा तुरुन्त डाक्टरलाई जानकारी दिनुहोस्।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Anticoagulants"
+    },
+    {
+      "id": "methotrexate-weekly",
+      "topic": "methotrexate",
+      "tags": ["methotrexate", "folitrax", "weekly", "dmard", "rheumatoid", "मेथोट्रेक्सेट", "हप्तामा एक", "हप्ता"],
+      "titleEn": "Methotrexate: Weekly-Only Safety Warning",
+      "titleNe": "मेथोट्रेक्सेट: हप्तामा एक पटक मात्र खाने चेतावनी",
+      "summaryEn": "For arthritis and many non-cancer conditions, methotrexate is taken ONCE A WEEK on one fixed day — taking it daily by mistake can be fatal.",
+      "summaryNe": "बाथ र अन्य धेरै रोगमा मेथोट्रेक्सेट हप्तामा एक बार मात्र खाइन्छ — भुलवश दिनहुँ खाँदा ज्यान जाने खतरा हुन्छ।",
+      "bulletsEn": [
+        "Mark one clear day of the week on your card and calendar (for example, Sunday only).",
+        "Double-check decimal strengths carefully (2.5 mg vs 5 mg vs 7.5 mg vs 10 mg).",
+        "If any reminder or label says 'daily', stop and confirm with your doctor immediately before taking it."
+      ],
+      "bulletsNe": [
+        "आफ्नो कार्ड र पात्रोमा हप्ताको एक निश्चित बार (जस्तै आइतबार मात्र) प्रस्ट चिन्ह लगाउनुहोस्।",
+        "दशमलव शक्ति (2.5 mg, 5 mg, 7.5 mg, 10 mg) राम्ररी जाँच्नुहोस्।",
+        "यदि कुनै लेबल वा रिमाइन्डरमा 'दिनहुँ' लेखेको छ भने खानुअघि तुरुन्त डाक्टरसँग यकिन गर्नुहोस्।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Weekly Safeguard"
+    },
+    {
+      "id": "missed-dose",
+      "topic": "missed_dose",
+      "tags": ["missed dose", "forgot", "skip", "double dose", "खुराक छुट्यो", "छुटे", "बिर्सिएँ"],
+      "titleEn": "General Guidance When You Miss a Dose",
+      "titleNe": "औषधिको खुराक छुटेमा सामान्य जानकारी",
+      "summaryEn": "Never automatically double your next dose to catch up — safe rules depend on the exact medicine.",
+      "summaryNe": "छुटेको खुराक पूरा गर्न आफैंले अर्को पटक दोब्बर औषधि नखानुहोस् — औषधि अनुसार नियम फरक हुन्छ।",
+      "bulletsEn": [
+        "Write down when you missed it (or tap Skipped in the app) so your doctor sees the true pattern.",
+        "For high-risk medicines (warfarin, insulin, epilepsy meds, weekly methotrexate), ask your doctor or pharmacist what to do.",
+        "If you miss doses often, tell your doctor so they can simplify your schedule safely."
+      ],
+      "bulletsNe": [
+        "खुराक छुटेको समय नोट गर्नुहोस् वा एपमा 'छोडेँ' चिन्ह लगाउनुहोस् ताकि डाक्टरले सही विवरण देख्न सकून्।",
+        "उच्च जोखिम औषधि (वार्फारिन, इन्सुलिन, छारेरोग, साप्ताहिक मेथोट्रेक्सेट) छुटेमा डाक्टर वा फार्मासिस्टलाई सोध्नुहोस्।",
+        "बारम्बार छुट्ने भएमा डाक्टरसँग सल्लाह गरी समय मिलाउन सकिन्छ।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Adherence"
+    },
+    {
+      "id": "reading-strip-expiry",
+      "topic": "pack_reading",
+      "tags": ["strip", "pack", "expiry", "mfg", "label", "batch", "generic", "पत्ता", "प्याक", "म्याद", "लेबल"],
+      "titleEn": "How to Read a Medicine Strip & Expiry Date",
+      "titleNe": "औषधिको पत्ता र म्याद (Expiry Date) कसरी पढ्ने",
+      "summaryEn": "Check four printed lines before swallowing any tablet: generic name, strength, release code (SR/CR/ER/DR), and expiry date.",
+      "summaryNe": "कुनै पनि औषधि खानुअघि पत्तामा छापिएका चार कुरा हेर्नुहोस्: जेनेरिक नाम, शक्ति, प्रकार (SR/CR/ER/DR) र म्याद।",
+      "bulletsEn": [
+        "Look for 'EXP' on the crimped edge of the strip — never use expired, swollen, or discolored tablets.",
+        "The big name is usually the brand; the smaller line underneath is the generic active ingredient.",
+        "Apps can read printed strip labels only — never rely on a camera to identify loose unmarked pills."
+      ],
+      "bulletsNe": [
+        "पत्ताको किनारमा 'EXP' हेर्नुहोस् — म्याद सकिएको, फुलेको वा रङ फेरिएको औषधि नखानुहोस्।",
+        "ठूलो अक्षरमा प्रायः ब्रान्ड नाम र सानो अक्षरमा मुख्य जेनेरिक तत्त्व लेखिएको हुन्छ।",
+        "एपले छापिएको पत्ता मात्र पढ्न सक्छ — खुल्ला, चिन्ह नभएको चक्की क्यामेराबाट चिन्न खोज्नु हुँदैन।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Label Reading"
+    },
+    {
+      "id": "company-brand-swaps",
+      "topic": "brand_swap",
+      "tags": ["company", "brand", "substitution", "pharmacy", "generic", "swap", "switch", "कम्पनी", "ब्रान्ड", "फार्मेसी", "फेरियो"],
+      "titleEn": "Why Pharmacy Company & Brand Swaps Matter",
+      "titleNe": "फार्मेसीमा कम्पनी वा ब्रान्ड फेरिँदा किन जाँच्ने?",
+      "summaryEn": "Two brands can list the same generic ingredient yet differ in release speed, inactive fillers, or steady blood levels.",
+      "summaryNe": "एउटै जेनेरिक नाम भए पनि फरक कम्पनीका औषधिमा घुलिने गति, अन्य मिश्रण र असरमा थोरै फरक पर्न सक्छ।",
+      "bulletsEn": [
+        "Always check the manufacturer name on the strip against your medicine card before leaving the pharmacy.",
+        "Company swaps matter most for thyroid, seizure, blood thinner, heart, transplant, and SR/CR medicines.",
+        "If the company changed, ask your pharmacist to explain and confirm with your doctor before taking it."
+      ],
+      "bulletsNe": [
+        "फार्मेसीबाट निस्कनुअघि पत्तामा रहेको कम्पनीको नाम आफ्नो औषधि कार्डसँग मिलाउनुहोस्।",
+        "थाइरोइड, छारेरोग, रगत पातलो, मुटु, प्रत्यारोपण र SR/CR औषधिमा कम्पनी फेरिनु विशेष संवेदनशील हुन्छ।",
+        "कम्पनी फेरिएको देखिएमा खानुअघि फार्मासिस्ट र डाक्टरसँग यकिन गर्नुहोस्।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Brand Consistency"
+    },
+    {
+      "id": "allergies-penicillin",
+      "topic": "allergies",
+      "tags": ["allergy", "penicillin", "amoxicillin", "augmentin", "sulfa", "nsaid", "rash", "एलर्जी", "पेनिसिलिन", "सल्फा"],
+      "titleEn": "Medicine Allergies & Penicillin Cross-Reactions",
+      "titleNe": "औषधि एलर्जी र पेनिसिलिन समूहको जोखिम",
+      "summaryEn": "A brand name hides its drug family — if you are allergic to penicillin, medicines like amoxicillin, cloxacillin, and Augmentin can trigger a reaction.",
+      "summaryNe": "ब्रान्ड नामभित्र औषधिको समूह लुकेको हुन्छ — पेनिसिलिन एलर्जी हुनेलाई amoxicillin, cloxacillin र Augmentin ले प्रतिक्रिया गर्न सक्छ।",
+      "bulletsEn": [
+        "Keep every past drug allergy recorded clearly on your profile card, wallet card, and app.",
+        "Always check drug classes: penicillin (amoxicillin), sulfa (cotrimoxazole/Septran), and NSAIDs (ibuprofen/diclofenac/aspirin).",
+        "If an unknown brand cannot be verified against your allergies, treat it as 'could not check' — never assume it is safe."
+      ],
+      "bulletsNe": [
+        "पुराना सबै औषधि एलर्जी आफ्नो प्रोफाइल कार्ड, छापेको कार्ड र एपमा प्रस्ट राख्नुहोस्।",
+        "औषधि समूह सधैं जाँच्नुहोस्: पेनिसिलिन (amoxicillin), सल्फा (Septran/cotrimoxazole) र NSAID (ibuprofen/diclofenac)।",
+        "कुनै ब्रान्ड नचिनिएमा 'जाँच्न सकिएन' मान्नुहोस् — सुरक्षित छ भनेर अनुमान नगर्नुहोस्।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Allergy Safety"
+    },
+    {
+      "id": "medicine-storage",
+      "topic": "storage",
+      "tags": ["storage", "heat", "humidity", "monsoon", "keep", "sunlight", "fridge", "भण्डारण", "गर्मी", "ओस", "वर्षा"],
+      "titleEn": "Storing Medicines Safely in Heat & Monsoon Humidity",
+      "titleNe": "गर्मी र वर्षाको ओसमा औषधि कसरी जोगाएर राख्ने",
+      "summaryEn": "Heat, direct sunlight, and bathroom humidity can weaken tablets before their expiry date.",
+      "summaryNe": "चर्को गर्मी, घाम र बाथरुमको ओसले म्याद नसकिँदै औषधिको असर घटाउन सक्छ।",
+      "bulletsEn": [
+        "Keep strips inside their original foil packs in a cool, dry cabinet away from children.",
+        "Do not store daily tablets in a sunny windowsill, kitchen stove area, or damp bathroom.",
+        "Check insulin or special syrup storage rules on the box (some require refrigeration before opening)."
+      ],
+      "bulletsNe": [
+        "औषधिलाई मूल पत्तामै राखेर बच्चाको पहुँचबाट टाढा चिसो र सुख्खा ठाउँमा राख्नुहोस्।",
+        "घाम लाग्ने झ्याल, चुलो नजिक वा ओसिलो बाथरुममा औषधि नराख्नुहोस्।",
+        "इन्सुलिन वा विशेष झोल औषधिको बट्टामा फ्रिजमा राख्नुपर्छ कि पर्दैन भनेर पढ्नुहोस्।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Storage"
+    },
+    {
+      "id": "noisy-clinic-visit",
+      "topic": "clinic_visit",
+      "tags": ["clinic", "hospital", "noisy", "visit", "doctor", "questions", "recording", "consent", "भेट", "हल्ला", "अस्पताल", "क्लिनिक"],
+      "titleEn": "Preparing for a Busy, Noisy Clinic Visit",
+      "titleNe": "भीडभाड र हल्ला हुने अस्पताल भेटको तयारी",
+      "summaryEn": "Clinic rooms can be rushed and loud — bring your medicine list and ask three clear questions before leaving.",
+      "summaryNe": "अस्पतालमा समय कम र हल्ला धेरै हुन सक्छ — त्यसैले आफ्नो औषधि सूची लिएर जानुहोस् र तीन मुख्य प्रश्न सोध्नुहोस्।",
+      "bulletsEn": [
+        "Ask permission before recording any visit summary, and keep the microphone close to the speaker.",
+        "Write down: (1) Why am I taking this? (2) Exact mg & daily vs weekly? (3) Same company needed?",
+        "Review extracted visit notes carefully — fill in anything marked blank or low confidence before saving."
+      ],
+      "bulletsNe": [
+        "भेटको सार रेकर्ड गर्नुअघि डाक्टरसँग अनुमति लिनुहोस् र माइक नजिक राख्नुहोस्।",
+        "टिपोट गर्नुहोस्: (१) यो औषधि किन? (२) मात्रा र दिनहुँ कि हप्ताको? (३) उही कम्पनी चाहिन्छ?",
+        "एपले निकालेको ड्राफ्ट राम्ररी हेर्नुहोस् — खाली वा अस्पष्ट ठाउँ यकिन गरेर मात्र सेभ गर्नुहोस्।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Clinic Preparation"
+    },
+    {
+      "id": "whatsapp-doctor-check",
+      "topic": "whatsapp",
+      "tags": ["whatsapp", "doctor", "ask", "confirm", "verify", "message", "ह्वाट्सएप", "डाक्टर", "सोध्ने"],
+      "titleEn": "When to Ask Your Doctor via WhatsApp",
+      "titleNe": "डाक्टरलाई ह्वाट्सएपमा कहिले सोध्ने?",
+      "summaryEn": "Short, structured WhatsApp questions help your doctor clarify pack changes or unclear handwriting quickly.",
+      "summaryNe": "छोटो र स्पष्ट ह्वाट्सएप सन्देशले कम्पनी फेरिएको वा अक्षर नबुझिएको कुरा तुरुन्त स्पष्ट गर्न मद्दत गर्छ।",
+      "bulletsEn": [
+        "Send a quick check when a pharmacy switches your company, strength, or release type (SR/CR/IR).",
+        "Share unclear or low-confidence prescription lines instead of guessing what was written.",
+        "Always review and confirm the message text yourself before tapping Send — keep private details minimal."
+      ],
+      "bulletsNe": [
+        "फार्मेसीले कम्पनी, शक्ति वा प्रकार (SR/CR/IR) फेरेमा छोटो सन्देश पठाएर सोध्नुहोस्।",
+        "पुर्जामा अक्षर नबुझिएमा अनुमान नगरी अस्पष्ट हरफ डाक्टरलाई पठाउनुहोस्।",
+        "पठाउनुअघि सन्देश आफैंले पढेर सहमति दिनुहोस् — अनावश्यक व्यक्तिगत विवरण नपठाउनुहोस्।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Doctor Communication"
+    },
+    {
+      "id": "elderly-family-care",
+      "topic": "elderly_care",
+      "tags": ["elderly", "parents", "family", "caregiver", "senior", "memory", "voice", "वृद्ध", "आमाबुबा", "परिवार", "ज्येष्ठ नागरिक"],
+      "titleEn": "Helping Elderly Family Members Manage Medicines",
+      "titleNe": "वृद्ध आमाबुबालाई औषधि व्यवस्थापनमा सघाउने",
+      "summaryEn": "Simple labels, printed wallet cards, Nepali voice readouts, and weekly checks reduce mix-ups for older adults.",
+      "summaryNe": "सरल लेबल, छापेको कार्ड, नेपाली आवाजमा सुनाउने सुविधा र हप्ताको जाँचले वृद्ध आमाबुबालाई गल्ती हुनबाट जोगाउँछ।",
+      "bulletsEn": [
+        "Use Simple Mode and large printed Wallet Cards listing allergies and doctor phone number.",
+        "Sort morning and evening strips clearly and keep weekly medicines (like methotrexate) separated from daily boxes.",
+        "Encourage reading the strip out loud or checking together before starting any newly bought refill."
+      ],
+      "bulletsNe": [
+        "सरल मोड (Simple Mode) र एलर्जी तथा डाक्टरको नम्बर भएको छापेको कार्ड प्रयोग गर्नुहोस्।",
+        "बिहान र बेलुकाको औषधि छुट्टाछुट्टै राख्नुहोस्, र हप्ताको औषधि (जस्तै मेथोट्रेक्सेट) दिनहुँको बट्टाबाट टाढा राख्नुहोस्।",
+        "नयाँ किनेको हरेक पत्ता खानुअघि सँगै पढेर वा आवाजमा सुनेर मिलाउनुहोस्।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Family Care"
+    },
+    {
+      "id": "nsaid-caution",
+      "topic": "nsaids",
+      "tags": ["nsaid", "painkiller", "ibuprofen", "diclofenac", "naproxen", "kidney", "stomach", "brufen", "flexon", "दुखाइ", "मिर्गौला", "पेट"],
+      "titleEn": "Painkiller (NSAID) Kidney & Stomach Caution",
+      "titleNe": "दुखाइ कम गर्ने औषधि (NSAID) मा मिर्गौला र पेट सावधानी",
+      "summaryEn": "Frequent use of NSAIDs like ibuprofen, diclofenac, or naproxen can irritate the stomach and strain the kidneys, especially in older adults.",
+      "summaryNe": "इबुप्रोफेन, डाइक्लोफेनाक वा नेप्रोक्सेन जस्ता दुखाइका औषधि धेरै खाँदा पेट पोल्न र मिर्गौलामा असर पर्न सक्छ।",
+      "bulletsEn": [
+        "Check whether you have an NSAID allergy or already take blood thinners or BP medicine before using one.",
+        "Avoid stacking two NSAID brands together (for example Brufen + Flexon both contain ibuprofen).",
+        "Ask your doctor or pharmacist before taking painkillers for more than a few days."
+      ],
+      "bulletsNe": [
+        "खानुअघि NSAID एलर्जी, रगत पातलो औषधि वा प्रेसरको औषधि खाइरहनु भएको छ कि छैन जाँच्नुहोस्।",
+        "दुई वटा NSAID सँगै नखानुहोस् (जस्तै Brufen र Flexon दुवैमा इबुप्रोफेन हुन्छ)।",
+        "केही दिनभन्दा बढी दुखाइको औषधि खानुपरेमा डाक्टर वा फार्मासिस्टसँग सोध्नुहोस्।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Painkiller Caution"
+    },
+    {
+      "id": "sr-cr-crushing",
+      "topic": "release_types",
+      "tags": ["sr", "cr", "er", "xr", "dr", "crush", "split", "chew", "sustained", "extended", "चक्की", "फोर्ने", "चपाउने"],
+      "titleEn": "Why You Should Never Crush SR / CR / ER / DR Tablets",
+      "titleNe": "SR / CR / ER / DR चक्की किन फोर्नु वा चपाउनु हुँदैन?",
+      "summaryEn": "Modified-release coatings slowly release medicine over 12–24 hours; crushing them dumps the whole dose at once.",
+      "summaryNe": "SR/CR/ER/DR लेपनले औषधिलाई बिस्तारै १२–२४ घण्टामा छोड्छ; फोरेर वा चपाएर खाँदा एकैचोटि धेरै मात्रा शरीरमा पुग्छ।",
+      "bulletsEn": [
+        "Never substitute an immediate-release (IR) tablet for a sustained-release (SR/CR) tablet without doctor approval.",
+        "If swallowing whole tablets is hard, ask your doctor or pharmacist for a liquid or safe alternative.",
+        "Look for SR, CR, ER, XR, XL, DR, or EC printed right after the strength on the strip."
+      ],
+      "bulletsNe": [
+        "डाक्टरको अनुमतिबिना SR/CR चक्कीको सट्टा सामान्य (IR) चक्की नलिनुहोस्।",
+        "सिंगो चक्की निल्न गाह्रो भएमा डाक्टर वा फार्मासिस्टसँग झोल वा सुरक्षित विकल्प सोध्नुहोस्।",
+        "पत्तामा शक्तिको पछाडि SR, CR, ER, XR, XL, DR वा EC लेखेको छ कि छैन हेर्नुहोस्।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Release Types"
+    },
+    {
+      "id": "ors-hydration",
+      "topic": "ors",
+      "tags": ["ors", "jeevan jal", "hydration", "diarrhea", "dehydration", "electrolyte", "जीवनजल", "पखाला", "पानी"],
+      "titleEn": "ORS (Jeevan Jal) & Safe Hydration",
+      "titleNe": "जीवनजल (ORS) र पानीको सन्तुलन",
+      "summaryEn": "Properly mixed ORS helps replace water and salts lost from diarrhea, vomiting, or hot-weather fever.",
+      "summaryNe": "सहि तरिकाले घोलेको जीवनजलले पखाला, बान्ता वा ज्वरोमा घटेको पानी र नुनको मात्रा सन्तुलन गर्छ।",
+      "bulletsEn": [
+        "Always mix one full packet with the exact amount of clean boiled-and-cooled water written on the packet.",
+        "Do not boil the mixed ORS solution, and discard leftover mixture after 24 hours.",
+        "Take small sips frequently and seek medical care if vomiting stops you from drinking or weakness worsens."
+      ],
+      "bulletsNe": [
+        "प्याकेटमा लेखिएको ठ्याक्कै मात्रामा उमालिसकेर सेलाएको सफा पानीमा पूरै प्याकेट घोल्नुहोस्।",
+        "घोलिसकेको जीवनजल नउमाल्नुहोस् र २४ घण्टापछि बाँकी फाल्नुहोस्।",
+        "थोरै–थोरै गरी बारम्बार पिउनुहोस्; बान्ताले पिउन नसकेमा वा कमजोरी बढेमा डाक्टरलाई देखाउनुहोस्।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Hydration"
+    },
+    {
+      "id": "eye-ear-drops",
+      "topic": "drops",
+      "tags": ["eye drops", "ear drops", "drops", "hygiene", "dropper", "आँखा", "कान", "थोपा", "सरसफाइ"],
+      "titleEn": "Eye & Ear Drop Hygiene & Bottle Checks",
+      "titleNe": "आँखा र कानको थोपा प्रयोग गर्दा सरसफाइ",
+      "summaryEn": "Eye and ear drop bottles look nearly identical — check the exact label word ('EYE' vs 'EAR') and keep the dropper tip clean.",
+      "summaryNe": "आँखा र कानको थोपाको बट्टा उस्तै देखिन सक्छ — बट्टामा 'EYE' वा 'EAR' प्रस्ट पढ्नुहोस् र टुप्पो सफा राख्नुहोस्।",
+      "bulletsEn": [
+        "Wash hands before use and never let the dropper tip touch your eye, eyelashes, ear, or fingers.",
+        "Never put ear drops into the eye — always double-check the label in bright light.",
+        "Note the opening date on the bottle, as many opened eye drops should be discarded after about 4 weeks (check label)."
+      ],
+      "bulletsNe": [
+        "प्रयोगअघि हात धुनुहोस् र थोपा हाल्ने टुप्पो आँखा, परेला, कान वा औंलामा नछुवाउनुहोस्।",
+        "कानको थोपा कहिल्यै आँखामा नहाल्नुहोस् — उज्यालोमा लेबल दोहोर्‍याएर पढ्नुहोस्।",
+        "बट्टा खोलेको मिति लेखेर राख्नुहोस्, धेरै आँखाका थोपा खोलेको करिब ४ हप्तापछि फेर्नुपर्छ (लेबल हेर्नुहोस्)।"
+      ],
+      "sourceLabel": "Draft Nepal Patient Guide · Drops Hygiene"
+    }
+  ]
+}

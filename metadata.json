@@ -1,0 +1,6 @@
+{
+  "name": "SwasthyaSathi",
+  "description": "Minimal bilingual health companion with AI document sorting, medicine safety checks, live camera assistant, voice read-aloud, and insurance policy billing guard.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
